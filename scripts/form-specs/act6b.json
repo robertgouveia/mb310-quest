@@ -1,0 +1,244 @@
+{
+  "a6b-006": {
+    "form": "CredManCustCreditCollectionsParameters",
+    "system": [],
+    "show": [
+      "CreditControlQueue_CrossCompanyCreditCheck",
+      "CreditControlQueue_CheckPaymTermIncrease",
+      "AutoRelease_AutoPost",
+      "CalculateStatisticsForZeroBalanceCustomers",
+      "CreditLimits_CreditLimitExchRateType",
+      "CreditLimits_CreditLimitAllowManualEditing",
+      "CreditLimits_CredManBypassInventoryReservations",
+      "CreditRating_CreditLineError"
+    ],
+    "answer": [
+      "CreditLimits_CreditLimitAllowManualEditing"
+    ],
+    "values": {
+      "CreditLimits_CreditLimitAllowManualEditing": "Yes"
+    }
+  },
+  "a6b-007": {
+    "form": "CustTable",
+    "show": [
+      "Credit_CreditMax",
+      "Credit_MandatoryCreditLimit",
+      "CustTable_CredManCustUnlimitedCredit",
+      "CredManGeneral_CredManExclude",
+      "CredManGeneral_CredManGroupId",
+      "Credit_CreditRating",
+      "editCustCollectionsContactPersonName",
+      "Invoice_InvoiceAccount"
+    ],
+    "answer": [
+      "CredManGeneral_CredManExclude"
+    ],
+    "explanation": "Exclude from credit management = Yes on the customer means credit management doesn't process that customer's orders. Unlimited credit limit only removes credit limit tests, so other rules such as days overdue could still hold orders. Mandatory credit limit forces the limit check, and the credit management group would bring the customer into more rules, not fewer."
+  },
+  "a6b-014": {
+    "form": "CustParameters",
+    "system": [],
+    "show": [
+      "CollectionAgent_CollectionsStatRepInterval",
+      "CollectionsOMTeam",
+      "CustParameters_PercentCustomersPerBatchTask",
+      "CollectionsWriteOff_CollectionsWriteOffLedgerJournalName",
+      "CollectionsWriteOff_CollectionsWriteOffSeparateSalesTax",
+      "CollectionsEmailTemplate_CollectionsGeneralSysEmailId",
+      "CollectionsEmailTemplate_CollectionsStatementSysEmailId"
+    ],
+    "answer": [
+      "CollectionsOMTeam"
+    ]
+  },
+  "a6b-022": {
+    "form": "CustCollections",
+    "show": [
+      "SetStatusAction",
+      "NSFPaymentJournalAction",
+      "WriteOffJournalAction",
+      "SettleJournalAction",
+      "CustTrans_Invoice",
+      "CustTrans_AmountCur",
+      "CustTrans_RemainAmountCur",
+      "CustTrans_DisputeStatus"
+    ],
+    "answer": [
+      "SetStatusAction"
+    ]
+  },
+  "a6b-035": {
+    "form": "CollectionLetterCourse",
+    "show": [
+      "CollectionLetterCourse_CollectionLetterCourse",
+      "CollectionLetterCourse_Name",
+      "CollectionLetterCourse_PaymTermId",
+      "CustCollectionLetterLine_CollectionLetterCode",
+      "CustCollectionLetterLine_FeeAccount",
+      "CustCollectionLetterLine_Fee",
+      "CustColletionLetterLine_TaxItemGroup",
+      "CustCollectionLetterLine_MinAmount",
+      "CustCollectionLetterLine_NumOfDays",
+      "CustCollectionLetterLine_Block"
+    ],
+    "answer": [
+      "CustCollectionLetterLine_Block"
+    ],
+    "values": {
+      "CustCollectionLetterLine_CollectionLetterCode": "Collection letter 3"
+    },
+    "prompt": "On the final step of Halcyon's sequence, Sam wants the customer to be stopped from receiving deliveries or invoices. Which field do you select?"
+  },
+  "a6b-036": {
+    "form": "CustPosting",
+    "show": [
+      "Identification_PostingProfile",
+      "Description_Name",
+      "CustLedgerAccounts_AccountCode",
+      "CustLedgerAccounts_SumAccount",
+      "CustLedgerAccounts_CollectionLetterCourse",
+      "CustLedgerAccounts_InterestCode",
+      "TableRestrictions_CollectionLetter",
+      "TableRestrictions_Interest"
+    ],
+    "answer": [
+      "CustLedgerAccounts_CollectionLetterCourse"
+    ],
+    "values": {
+      "TableRestrictions_CollectionLetter": "Yes"
+    }
+  },
+  "a6b-050": {
+    "form": "CredManTable",
+    "system": [],
+    "show": [
+      "CredManTable_SalesId",
+      "SalesTable_CustAccount",
+      "Status_CredManReason",
+      "Status_Status",
+      "Status_ReleaseReasonId",
+      "Review_ReviewDate"
+    ],
+    "answer": [
+      "RefreshProcess"
+    ]
+  },
+  "a6b-057": {
+    "form": "CustParameters",
+    "system": [],
+    "show": [
+      "CollectionAgent_CollectionsStatRepInterval",
+      "CollectionsOMTeam",
+      "CollectionsWriteOff_CollectionsWriteOffLedgerJournalName",
+      "CollectionsWriteOff_CollectionsWriteOffSeparateSalesTax",
+      "CollectionsEmailTemplate_CollectionsStatementSysEmailId"
+    ],
+    "answer": [
+      "CollectionsWriteOff_CollectionsWriteOffSeparateSalesTax"
+    ],
+    "explanation": "Separate sales tax = Yes creates a separate journal line for sales tax amounts in write-off journals, which helps adjust the sales tax liability. The write-off journal is just the default journal name, and the Collections defaults and email templates don't affect write-off lines."
+  },
+  "a6b-063": {
+    "form": "Interest",
+    "system": [
+      "New"
+    ],
+    "show": [
+      "CustInterest_InterestCode",
+      "CustInterest_Txt",
+      "CustInterest_CustInterestType",
+      "CustInterestVersion_GraceDays",
+      "CustInterest_InvoicePer",
+      "CustInterest_InvoiceCalculate",
+      "CustInterest_AccountDebit",
+      "CustInterest_DebitInterestByrange",
+      "CustInterest_DebitPercentageAmount",
+      "CustInterest_DebitInterestPercent"
+    ],
+    "answer": [
+      "CustInterest_InvoiceCalculate"
+    ],
+    "values": {
+      "CustInterest_InterestCode": "DE-DAILY",
+      "CustInterest_InvoicePer": "1"
+    },
+    "prompt": "Halcyon's German entity must charge interest for every day an invoice is late, prorated using the actual number of days in each month. Calculate interest every is already 1. Which field do you set to Calendar day?",
+    "explanation": "The Day/Mth unit next to Calculate interest every decides the period: Calendar day calculates interest daily, prorating at 1 divided by the number of days in the month, while Day always uses 1/30. Monthly interest % sets the rate, not the period, and Interest by range is for stepped rates."
+  },
+  "a6b-028": {
+    "form": "contract:CustAccountStatementExtContract",
+    "title": "Customer account statement",
+    "system": [],
+    "show": [
+      "parmFromDate",
+      "parmToDate",
+      "parmOnlyOpen",
+      "parmPrintAging",
+      "parmAgingBucket",
+      "parmInterval",
+      "parmDayMonth",
+      "parmPrintingDirection",
+      "parmUsePrintManagement"
+    ],
+    "answer": [
+      "parmAgingBucket"
+    ],
+    "prompt": "Sam wants the aging summary on the statement to use Halcyon's HAL-30 buckets rather than a manual interval. Which field do you set?"
+  },
+  "a6b-029": {
+    "form": "contract:CustAccountStatementExtContract",
+    "title": "Customer account statement",
+    "system": [],
+    "show": [
+      "parmFromDate",
+      "parmToDate",
+      "parmOnlyOpen",
+      "parmPrintAging",
+      "parmAgingBucket",
+      "parmInterval",
+      "parmDayMonth",
+      "parmPrintingDirection",
+      "parmUsePrintManagement"
+    ],
+    "answer": [
+      "parmUsePrintManagement"
+    ],
+    "prompt": "Statements for 300 customers must go out by email according to each customer's own settings, not to the user's printer. Which field ensures this?"
+  },
+  "a6b-043": {
+    "form": "CustAgingSnapshot",
+    "system": [],
+    "show": [
+      "AgingPeriodDef",
+      "CustomerPool",
+      "AgedBy",
+      "AgingDateType",
+      "AgingDate",
+      "DisputeAutomation",
+      "AgeCustomersWithNoOpenTransactions",
+      "BypassCreditLimitCalcDuringAging"
+    ],
+    "answer": [
+      "BypassCreditLimitCalcDuringAging"
+    ]
+  },
+  "a6b-064": {
+    "form": "runbase:CustInterestCreate",
+    "title": "Create interest notes",
+    "system": [],
+    "show": [
+      "dialogFromDate",
+      "dialogToDate",
+      "dialogInterestOnInvoices",
+      "dialogInterestOnPayments",
+      "dialogInterestOnInterest",
+      "dialogPostingSpec",
+      "dialogPostingProfile"
+    ],
+    "answer": [
+      "dialogPostingSpec"
+    ],
+    "explanation": "Use posting profile from = Transaction uses each transaction's own posting profile, falling back to the profile on Accounts receivable parameters if a transaction has none. Account uses the customer's profile, and Select uses the profile in the Posting profile field. The Interest toggle would calculate interest on interest."
+  }
+}

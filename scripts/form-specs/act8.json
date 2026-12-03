@@ -1,0 +1,280 @@
+{
+  "a8-002": {
+    "form": "VendPosting",
+    "show": [
+      "Identification_PostingProfile",
+      "Description_Name",
+      "VendLedgerAccounts_AccountCode",
+      "VendLedgerAccounts_Num",
+      "VendLedgerAccounts_SumAccount",
+      "VendLedgerAccounts_VATprepaymentsAccount",
+      "VendLedgerAccounts_PurchLedgerAccount",
+      "VendLedgerAccounts_PurchLedgerOffsetAccount",
+      "Rights_group_Cancel",
+      "Administration_PostingProfileClose"
+    ],
+    "answer": [
+      "VendLedgerAccounts_SumAccount"
+    ],
+    "values": {
+      "VendLedgerAccounts_AccountCode": "Group",
+      "VendLedgerAccounts_Num": "FOREIGN"
+    }
+  },
+  "a8-009": {
+    "form": "VendParameters",
+    "system": [],
+    "show": [
+      "ChangeProposalOptions_VendTableChangeProposalIsEnabled",
+      "ChangeProposalOptions_ChangeProposalDataEntityBehavior",
+      "Options_VendBankAccountWorkflowOnCreationIsEnabled",
+      "Options_VendBankAccountChangeProposalIsEnabled",
+      "Options_VendBankAccountChangeProposalDataEntityBehavior"
+    ],
+    "answer": [
+      "Options_VendBankAccountWorkflowOnCreationIsEnabled"
+    ]
+  },
+  "a8-016": {
+    "form": "VendTable",
+    "system": [
+      "New",
+      "Delete",
+      "Workflow"
+    ],
+    "actions": [
+      "VendChangeProposal"
+    ],
+    "show": [
+      "List_VendTable_AccountNum",
+      "Posting_VendGroup",
+      "Payment_PaymTermId",
+      "Payment_PaymMode",
+      "Payment_BankAccount"
+    ],
+    "answer": [
+      "system:Workflow"
+    ],
+    "values": {
+      "Payment_PaymTermId": "Net45"
+    },
+    "prompt": "A clerk changed the vendor's Terms of payment, which is enabled for approval, and saved. The status says the changes are not submitted. Which action do you open to submit the change for approval?",
+    "explanation": "Once a proposed change exists, the Action Pane shows Proposed changes and Workflow. Proposed changes only lets you review or discard; Workflow > Submit sends it to approval and the status becomes Changes pending approval. Editing the field again only adds another proposal."
+  },
+  "a8-022": {
+    "form": "VendParameters",
+    "system": [],
+    "show": [
+      "InvoiceMatching_UseInvoiceMatching",
+      "InvoiceMatching_PostInvoiceMatchDiscrepancies",
+      "InvoiceMatching_AutomaticHeaderMatching",
+      "VendParameters_MatchingPolicy",
+      "VendParameters_MatchingPolicyAllowOverride",
+      "VendParameters_UseExtendedPriceMatching",
+      "InvoiceMatching_UseTotalPriceMatching",
+      "InvoiceMatching_TotalPriceTolerancePercentage",
+      "VendParameters_UseMiscChargeMatching"
+    ],
+    "answer": [
+      "InvoiceMatching_PostInvoiceMatchDiscrepancies"
+    ]
+  },
+  "a8-030": {
+    "form": "PurchCopying",
+    "system": [],
+    "show": [
+      "QtyFactor",
+      "ReverseSign",
+      "CopyMarkup",
+      "RecalculateAmount",
+      "CopyPrecisely",
+      "DeleteLines",
+      "CopyHeader",
+      "VendInvoiceJour_InvoiceNum"
+    ],
+    "answer": [
+      "CopyMarkup"
+    ],
+    "values": {
+      "ReverseSign": "Yes"
+    }
+  },
+  "a8-035": {
+    "form": "VendParameters",
+    "system": [],
+    "show": [
+      "AutomationWorkflowSubmission",
+      "AutomationProductReceiptMatching",
+      "AutomationProductReceiptMatchingMaxAttempts",
+      "VendParameters_AutomationPrepaymentApplication",
+      "VendParameters_BlockAutomationWhenPrepaymentApplicationFailed"
+    ],
+    "answer": [
+      "AutomationWorkflowSubmission"
+    ]
+  },
+  "a8-043": {
+    "form": "LedgerJournalTransVendInvoice",
+    "show": [
+      "ITMSelectLedgerJournalCostLines",
+      "ButtonSettlement",
+      "LedgerJournalTrans_Invoice",
+      "LedgerJournalTrans_AmountCurCredit",
+      "LedgerJournalTrans_OffsetAccountType",
+      "DocumentDateGrid",
+      "LedgerJournalTrans_Txt"
+    ],
+    "answer": [
+      "ITMSelectLedgerJournalCostLines"
+    ],
+    "values": {
+      "LedgerJournalTrans_Txt": "Ocean freight"
+    }
+  },
+  "a8-047": {
+    "form": "MarkupTable",
+    "show": [
+      "MarkupTable_TaxItemGroup",
+      "MarkupTable_MaxAmount",
+      "CustType",
+      "CustPosting",
+      "CustAccount",
+      "VendType",
+      "VendPosting",
+      "VendAccount"
+    ],
+    "answer": [
+      "CustType"
+    ],
+    "prompt": "Halcyon wants inbound freight on stocked items to become part of the item cost, while the vendor is owed the charge. Which field do you set to Item?",
+    "explanation": "Debit type = Item adds the charge to the item cost, and Credit type = Customer/Vendor adds it to the vendor balance. Debit type = Ledger account with an expense account would expense it instead; Debit posting and Debit account are only used for the Ledger account type."
+  },
+  "a8-054": {
+    "form": "VendInvoiceTemplate",
+    "show": [
+      "VendInvoiceTemplate_TemplateName",
+      "VendInvoiceTemplate_TemplateDescription",
+      "Administration_PostingProfile",
+      "Payment_PaymMode",
+      "Payment_Payment",
+      "VendInvoiceTemplateLine_AmountCur"
+    ],
+    "answer": [
+      "Payment_PaymMode"
+    ],
+    "values": {
+      "VendInvoiceTemplate_TemplateName": "RENT"
+    }
+  },
+  "a8-060": {
+    "form": "VendPaymMode",
+    "show": [
+      "Overview_PaymMode",
+      "Overview_PaymSumBy",
+      "Overview_PaymentType",
+      "Posting_AccountType",
+      "Posting_PaymAccount",
+      "VendPaymFormat",
+      "FileFormats_UseGERConfiguration",
+      "FileFormats_ERFormatMappingID",
+      "FileFormats_UseGERConfigurationForReturn",
+      "FileFormats_ERReturnConfiguration"
+    ],
+    "answer": [
+      "FileFormats_ERFormatMappingID"
+    ],
+    "values": {
+      "Overview_PaymMode": "SEPA",
+      "FileFormats_UseGERConfiguration": "Yes"
+    },
+    "explanation": "With Generic electronic Export format set to Yes, the Export format configuration field selects the ER format, such as ISO20022 Credit transfer. The Setup button is for the older non-ER formats, the Return format fields handle files coming back from the bank, and Payment account only sets the paying bank."
+  },
+  "a8-067": {
+    "form": "LedgerJournalTransVendPaym",
+    "show": [
+      "LedgerJournalTrans_TransDate",
+      "LedgerJournalTrans_AmountCurDebit",
+      "LedgerJournalTrans_CurrencyCode1",
+      "LedgerJournalTrans_PaymMode1",
+      "LedgerJournalTrans_Prepayment",
+      "LedgerJournalTrans_PostingProfile"
+    ],
+    "answer": [
+      "LedgerJournalTrans_Prepayment"
+    ],
+    "values": {
+      "LedgerJournalTrans_AmountCurDebit": "20,000.00",
+      "LedgerJournalTrans_CurrencyCode1": "GBP"
+    }
+  },
+  "a8-078": {
+    "form": "ProjCategory",
+    "actions": [
+      "Rates"
+    ],
+    "show": [
+      "DetailsCategoryId",
+      "DetailsCategoryName",
+      "Identification_CategoryGroupId",
+      "Trv_Identification_ExpType",
+      "TrvCostType_LedgerDimension",
+      "TrvValidatePayment_PayMethod"
+    ],
+    "answer": [
+      "Rates"
+    ],
+    "values": {
+      "DetailsCategoryId": "MILEAGE",
+      "Trv_Identification_ExpType": "Mileage"
+    }
+  },
+  "a8-085": {
+    "form": "TrvExpenses",
+    "system": [],
+    "actions": [
+      "NewUnattachedExpenseLine",
+      "CreateExpenseReport",
+      "ReceiptsButton",
+      "ItemizeButton",
+      "TrvAccountingDistExpenseReport",
+      "SplitUnattachedExpenseButton"
+    ],
+    "show": [
+      "TrvExpTrans_CostType",
+      "TrvExpTrans_TransDate",
+      "TrvExpTrans_MerchantId",
+      "TrvExpTrans_PayMethod",
+      "TrvExpTrans_AmountCurr",
+      "TrvExpTrans_ExchangeCode",
+      "TrvExpTrans_AdditionalInformation",
+      "TrvExpTrans_InterCompanyLE"
+    ],
+    "answer": [
+      "ItemizeButton"
+    ],
+    "values": {
+      "TrvExpTrans_CostType": "Hotel",
+      "TrvExpTrans_AmountCurr": "640.00",
+      "TrvExpTrans_ExchangeCode": "GBP"
+    },
+    "explanation": "Itemize splits one expense into subcategory lines (date, subcategory, amount, quantity), and the Itemizations tab tracks the itemized and remaining amounts against the total. Split divides an expense into separate expenses, and changing Expense category or Legal entity doesn't break the bill down."
+  },
+  "a8-072": {
+    "form": "runbase:VendExchAdj",
+    "title": "Foreign currency revaluation",
+    "system": [],
+    "show": [
+      "dialogExchPrinciple",
+      "dialogPostingDate",
+      "dialogExchRateDate",
+      "dialogPostingSpec",
+      "dialogDimSpec",
+      "dialogPrint",
+      "dialogTransExchAdjTxt"
+    ],
+    "answer": [
+      "dialogDimSpec"
+    ],
+    "explanation": "Dimension = Posting copies the dimensions of the revalued transaction; Table uses the vendor's dimensions; None posts no dimensions. Use posting profile from decides the AP main account, not dimensions."
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "a3-003": {
+    "form": "BankAccountTable",
+    "actions": [
+      "Transactions",
+      "BankAccountBalance",
+      "BankAccountStatement",
+      "BankStatementTable",
+      "BankReconciliationHeader"
+    ],
+    "show": [
+      "Identification_AccountID",
+      "Description_Name",
+      "BankAccountCodes_BankGroupId",
+      "Identification_RegistrationNum",
+      "Identification_AccountNum",
+      "Ledger_LedgerAccount",
+      "Currency_CurrencyCode",
+      "Currency_BankMultiCurrency",
+      "Administration_BankAccountStatus",
+      "Identification_SWIFTNo",
+      "Identification_IBAN",
+      "BankReconciliation_BankReconciliationEnabled"
+    ],
+    "answer": [
+      "Currency_BankMultiCurrency"
+    ],
+    "values": {
+      "Identification_AccountID": "HAL-CAD",
+      "Currency_CurrencyCode": "CAD"
+    }
+  },
+  "a3-010": {
+    "form": "VendPaymMode",
+    "show": [
+      "Overview_PaymMode",
+      "Overview_Name",
+      "Overview_PaymSumBy",
+      "Overview_PaymentType",
+      "Posting_AccountType",
+      "Posting_PaymAccount",
+      "VendPaymFormat",
+      "FileFormats_UseGERConfiguration",
+      "FileFormats_ERFormatMappingID",
+      "FileFormats_PaymGenerationLineLimit",
+      "FileFormats_UseGERConfigurationForReturn",
+      "FileFormats_ERReturnConfiguration"
+    ],
+    "answer": [
+      "FileFormats_ERFormatMappingID"
+    ],
+    "values": {
+      "Overview_PaymMode": "BACS",
+      "FileFormats_UseGERConfiguration": "Yes"
+    },
+    "explanation": "With Generic electronic Export format = Yes, you choose the ER format in Export format configuration. The Setup button is for the older built-in X++ formats, Maximum number of transactions per payment file only splits large runs, and the Return format fields handle files coming back from the bank, not the payment file itself."
+  },
+  "a3-016": {
+    "form": "BankAccountTable",
+    "actions": [
+      "Transactions",
+      "BankAccountBalance",
+      "BankAccountStatement",
+      "BankStatementTable",
+      "BankReconciliationHeader"
+    ],
+    "show": [
+      "Identification_AccountID",
+      "BankReconciliation_BankReconciliationEnabled",
+      "BankAccountTable_BankReconAllowedPennyDifference",
+      "BankReconciliation_BankStatementFormat",
+      "BankReconciliation_BankStatementName",
+      "BankReconciliation_TimeZonePreference",
+      "BankReconciliation_ReverseDebitCredit",
+      "BankReconciliationAutomation_BankReconMatchAutoAfterImport",
+      "BankReconciliationAutomation_BankReconciliationMatchRuleSet",
+      "BankReconciliationAutomation_CustPaymentJournal",
+      "BankReconciliationAutomation_VendPaymentJournal"
+    ],
+    "answer": [
+      "BankReconciliation_BankStatementName"
+    ],
+    "values": {
+      "Identification_AccountID": "HAL-GBP-OPER",
+      "BankReconciliation_BankReconciliationEnabled": "Yes"
+    }
+  },
+  "a3-019": {
+    "form": "BankParameters",
+    "system": [],
+    "show": [
+      "NSF_NSFTransactionType",
+      "PaymentCopies_AllowPaymentCopies",
+      "CreditLimit_CreditLimitTolerance",
+      "BankParameters_BankStatementShowDrCrAmount",
+      "BankReconciliationMatchingValidation_CheckReconciliationMatchingTransType",
+      "BankParameters_BankReconciliationMatchDuplicates",
+      "BankParameters_AllowEditBankStatement"
+    ],
+    "answer": [
+      "BankParameters_BankReconciliationMatchDuplicates"
+    ]
+  },
+  "a3-024": {
+    "form": "BankReconciliation",
+    "system": [],
+    "actions": [
+      "BankAccountReconcile",
+      "BankMarkChequeReconcile",
+      "MarkAllTransactionsClearedButton",
+      "MarkAllTransactionsUnclearedButton",
+      "ToggleTransactionSummaryButton",
+      "BankDeposit"
+    ],
+    "show": [
+      "AllCleared",
+      "MarkSelectedButton",
+      "BankAccountTrans_Included",
+      "BankAccountTrans_bankTransTypeGrid",
+      "BankAccountTrans_TransDateGrid",
+      "BankAccountTrans_AmountCurGrid",
+      "BankAccountTrans_AmountCorrectGrid"
+    ],
+    "answer": [
+      "MarkAllTransactionsClearedButton"
+    ],
+    "explanation": "Mark all as cleared selects Cleared for every listed transaction at once. Mark selected as cleared only clears the lines you've highlighted, Mark check interval only clears a range of checks, and Reconcile account posts the reconciliation, which only makes sense after the lines are cleared."
+  },
+  "a3-030": {
+    "form": "LedgerCovParameters",
+    "system": [],
+    "show": [
+      "LiquidityMainAccountReferenceGroupControl",
+      "BankAccountId",
+      "LedgerAccountCov_FromMainAccount",
+      "LedgerAccountCov_Value",
+      "LedgerAccountCov_Payment",
+      "LedgerAccountCov_ToMainAccount",
+      "CustParameters_Invocie2Due",
+      "CustParameters_ClearingLedgerDimension"
+    ],
+    "answer": [
+      "LiquidityMainAccountReferenceGroupControl"
+    ]
+  },
+  "a3-031": {
+    "form": "LedgerCovParameters",
+    "system": [],
+    "show": [
+      "SalesParameters_Delivery2Invoice",
+      "CustParameters_Invocie2Due",
+      "CustParameters_Due2Payment",
+      "CustParameters_ClearingLedgerDimension",
+      "CustParameters_BudgetSettle",
+      "PurchParameters_Delivery2Invoice",
+      "VendParameters_Invoice2Due",
+      "VendParameters_Due2Payment"
+    ],
+    "answer": [
+      "CustParameters_Due2Payment"
+    ],
+    "prompt": "Halcyon's customers usually pay about 10 days after the invoice due date. Which field on the Sales forecast defaults FastTab captures that delay for the forecast?"
+  },
+  "a3-048": {
+    "form": "PaymTerm",
+    "show": [
+      "Identification_PaymTermId",
+      "Description_Description",
+      "Administration_PaymMethod",
+      "Administration_NumOfDays",
+      "Administration_NumOfMonths",
+      "Administration_PaymDayId",
+      "Administration_PaymSched",
+      "Administration_Cash",
+      "CashAccount"
+    ],
+    "answer": [
+      "Administration_PaymMethod"
+    ],
+    "values": {
+      "Identification_PaymTermId": "Net30EOM",
+      "Administration_PaymMethod": "Net",
+      "Administration_NumOfDays": "30"
+    }
+  },
+  "a3-052": {
+    "form": "CustVendNettingAgreement",
+    "show": [
+      "Header_AgreementName",
+      "Header_AgreementDescription",
+      "Header_AgreementStatus",
+      "General_JournalName",
+      "General_MainAccount",
+      "Grid_CustCompany",
+      "Grid_CustAccount",
+      "Grid_VendCompany",
+      "Grid_VendAccount"
+    ],
+    "answer": [
+      "General_MainAccount"
+    ],
+    "values": {
+      "Header_AgreementName": "Brightwater"
+    },
+    "explanation": "The agreement's Account field (General FastTab) is the bridging main account created for netting. The Journal name must be of type Customer and vendor netting but doesn't define the account, and the Parties fields only pair the customer with the vendor."
+  },
+  "a3-055": {
+    "form": "CustVendNettingRuleForm",
+    "system": [
+      "New",
+      "Delete"
+    ],
+    "show": [
+      "RuleName",
+      "Description",
+      "Sequence",
+      "Selection",
+      "IncludeCredDebtNote",
+      "Active",
+      "CriteriaType",
+      "Operator",
+      "ValueCompany",
+      "Value"
+    ],
+    "answer": [
+      "Sequence"
+    ],
+    "explanation": "Netting sequence offers By due date (oldest to newest or newest to oldest) and By invoice balance (largest to smallest or smallest to largest). Netting agreement decides which agreements the rule covers, and the Netting criteria FastTab filters accounts and currency."
+  },
+  "a3-041": {
+    "form": "BankCurrencyRevalDialog",
+    "system": [],
+    "show": [
+      "TransDate",
+      "DateOfRate",
+      "LegalEntity",
+      "BankAccountTable_AccountID",
+      "BankAccountTable_Name",
+      "RunMode",
+      "OKButton"
+    ],
+    "answer": [
+      "RunMode"
+    ],
+    "explanation": "Preview before posting shows the results, which can be exported to Excel and posted without running the process again. Revaluation date sets the cut-off and Exchange rate date the rate used, and the bank account grid only chooses which accounts are revalued."
+  }
+}

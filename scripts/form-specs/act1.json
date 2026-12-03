@@ -1,0 +1,250 @@
+{
+  "a1-006": {
+    "form": "DimensionDetails",
+    "show": [
+      "EntityList",
+      "DimensionAttribute_Name",
+      "Description_ReportColumnName",
+      "Mask",
+      "DimensionAttribute_CopyValuesOnCreate"
+    ],
+    "answer": [
+      "EntityList"
+    ],
+    "values": {
+      "DimensionAttribute_Name": "Department"
+    },
+    "explanation": "Use values from selects the system entity that backs the dimension; choosing Departments makes it entity-backed. Dimension name and Report column name are only labels, and Dimension value mask applies only to custom dimensions, whose values you type yourself."
+  },
+  "a1-012": {
+    "form": "FinTagConfiguration",
+    "show": [
+      "TagConfigurationGrid_TagName",
+      "TagConfigurationGrid_ValueType",
+      "TagConfigurationGrid_Active",
+      "TagConfigurationGrid_BackingEntityLabel"
+    ],
+    "answer": [
+      "TagConfigurationGrid_ValueType"
+    ],
+    "values": {
+      "TagConfigurationGrid_TagName": "PO_number",
+      "TagConfigurationGrid_ValueType": "List",
+      "TagConfigurationGrid_BackingEntityLabel": "Purchase orders"
+    },
+    "explanation": "List and Custom list tags do not validate entered values. Changing Value type to Fixed list (or Fixed custom list) and reactivating the tag makes the system accept only values in the list. Changing Use values from or renaming the tag adds no validation, and tags can't be deleted, only switched off with Activate or deactivate tags."
+  },
+  "a1-017": {
+    "form": "MainAccount",
+    "show": [
+      "DetailAccountNum",
+      "DetailAccountName",
+      "Ledger_Type",
+      "Ledger_Category",
+      "DebitCreditGroup_DebitCreditProposal",
+      "DebitCreditGroup_DebitCreditCheck",
+      "Administration_IsBlockedForManualEntry",
+      "Administration_IsSuspended",
+      "Currency_CurrencyCode"
+    ],
+    "answer": [
+      "Administration_IsBlockedForManualEntry"
+    ],
+    "values": {
+      "DetailAccountNum": "130100",
+      "DetailAccountName": "Accounts receivable",
+      "Ledger_Type": "Asset"
+    },
+    "explanation": "Do not allow manual entry blocks manual journal entry, import and defaulting of the account, so it can only be reached through posting profiles, keeping AR in balance with the ledger. Suspended would stop all posting, including the posting profile postings, and DB/CR requirement only restricts the debit or credit side."
+  },
+  "a1-018": {
+    "form": "MainAccount",
+    "show": [
+      "DetailAccountNum",
+      "DetailAccountName",
+      "Ledger_Type",
+      "DebitCreditGroup_DebitCreditProposal",
+      "DebitCreditGroup_DebitCreditCheck",
+      "DebitCreditGroup_DebitCreditBalanceDemand",
+      "Administration_IsBlockedForManualEntry",
+      "Currency_MandatoryCurrency",
+      "User_MandatoryUser",
+      "Posting_MandatoryPosting"
+    ],
+    "answer": [
+      "DebitCreditGroup_DebitCreditCheck"
+    ],
+    "values": {
+      "DetailAccountNum": "599900",
+      "DetailAccountName": "Credit adjustments"
+    },
+    "explanation": "DB/CR requirement limits the account to debit-only or credit-only transactions and is checked when journals are validated and posted. DB/CR default only suggests a default side and blocks nothing. Posting type validation controls posting types, not the debit or credit side."
+  },
+  "a1-023": {
+    "form": "LedgerAccountAlias",
+    "show": [
+      "Description_Name",
+      "AliasType",
+      "AccountStructure",
+      "LegalEntity",
+      "LedgerAccountAliasDefinition",
+      "InitialSegment"
+    ],
+    "answer": [
+      "InitialSegment"
+    ],
+    "values": {
+      "Description_Name": "PETTY",
+      "LedgerAccountAliasDefinition": "110300-ADMIN-CC100"
+    }
+  },
+  "a1-024": {
+    "form": "MainAccountCategory",
+    "show": [
+      "LedgerAccountCategory_AccountCategory",
+      "LedgerAccountCategory_Description",
+      "LedgerAccountCategory_AccountType",
+      "MainAccountCategory_AccountCategoryDisplayOrder",
+      "LedgerAccountCategory_Closed"
+    ],
+    "answer": [
+      "LinkMainAccounts"
+    ],
+    "values": {
+      "LedgerAccountCategory_AccountCategory": "CASH",
+      "LedgerAccountCategory_Description": "Cash and bank"
+    }
+  },
+  "a1-030": {
+    "form": "MainAccount",
+    "show": [
+      "DetailAccountNum",
+      "DetailAccountName",
+      "Administration_IsBlockedForManualEntry",
+      "Administration_IsSuspended",
+      "MainAccountLegalEntity_LegalEntity",
+      "DimensionAttributeValueLedgerOverride_IsSuspended",
+      "DimensionAttributeValueLedgerOverride_ActiveFrom",
+      "DimensionAttributeValueLedgerOverride_ActiveTo",
+      "MainAccountLegalEntity_DoNotAllowManualEntry"
+    ],
+    "answer": [
+      "DimensionAttributeValueLedgerOverride_IsSuspended"
+    ],
+    "values": {
+      "DetailAccountNum": "618500",
+      "DetailAccountName": "Works council costs",
+      "MainAccountLegalEntity_LegalEntity": "HCUS"
+    },
+    "explanation": "Selecting Suspended on the HCUS line under Legal entity overrides blocks the account only in the US company while Germany keeps using it. Suspended on the General tab would block every company, Do not allow manual entry still lets posting profiles post, and Active from/Active to set a date window rather than blocking the account."
+  },
+  "a1-037": {
+    "form": "DimensionConfigureAccountStructure",
+    "system": [],
+    "actions": [
+      "EditHierarchyButton",
+      "NewHierarchyButton",
+      "DeleteHierarchyButton",
+      "DuplicateHierarchyButton",
+      "ActivateHierarchyButton",
+      "ValidateHierarchyButton",
+      "CancelHierarchyActivationButton",
+      "LedgerAccountRulesButton"
+    ],
+    "show": [
+      "TitleGroup_DimensionHierarchyName",
+      "TitleGroup_DimensionHierarchyDescription",
+      "TitleGroup_DimensionHierarchyStatus",
+      "ConstraintCriteriaOnlyShowOverlappingCheckBox"
+    ],
+    "answer": [
+      "ActivateHierarchyButton"
+    ],
+    "values": {
+      "TitleGroup_DimensionHierarchyName": "HAL-PL",
+      "TitleGroup_DimensionHierarchyStatus": "Draft"
+    },
+    "explanation": "Activate validates the structure, makes it active, and runs a batch job that synchronises unposted transactions to the new rules. Validate only checks the draft and changes nothing, and Edit simply reopens the structure as a draft."
+  },
+  "a1-043": {
+    "form": "ExchangeRate",
+    "show": [
+      "Details_FromCurrencyCode",
+      "Details_ToCurrencyCode",
+      "Details_ExchangeRateDisplayFactor",
+      "StartDisplayDateRange",
+      "EndDisplayDateRange",
+      "ExchangeRate_ValidFrom",
+      "ExchangeRate_ExchangeRate"
+    ],
+    "answer": [
+      "Details_ExchangeRateDisplayFactor"
+    ],
+    "values": {
+      "Details_FromCurrencyCode": "JPY",
+      "Details_ToCurrencyCode": "GBP"
+    }
+  },
+  "a1-049": {
+    "form": "LedgerExchAdjPosting",
+    "show": [
+      "CurrencyCode_GL",
+      "Currency_GL",
+      "AccountCode_GL",
+      "AccountRel_GL",
+      "LedgerDimension_GL",
+      "CurrencyCode_AP",
+      "AccountCode_AP",
+      "LedgerDimension_AP"
+    ],
+    "answer": [
+      "DefaultLevel"
+    ]
+  },
+  "a1-055": {
+    "form": "Ledger",
+    "system": [],
+    "actions": [
+      "LedgerCalendar",
+      "LedgerPeriodRecalculation",
+      "ValidateChartOfAccountUsage"
+    ],
+    "show": [
+      "Ledger_ChartOfAccounts",
+      "Ledger_FiscalCalendar",
+      "Ledger_AccountingCurrency",
+      "Ledger_ReportingCurrency",
+      "Ledger_DefaultExchangeRateType",
+      "Ledger_ReportingCurrencyExchangeRateType",
+      "Ledger_BudgetExchangeRateType",
+      "LedgerGainLossAccount_AccountType",
+      "RevaluationAccount"
+    ],
+    "answer": [
+      "Ledger_ReportingCurrencyExchangeRateType"
+    ],
+    "values": {
+      "Ledger_AccountingCurrency": "USD",
+      "Ledger_ReportingCurrency": "GBP"
+    }
+  },
+  "a1-042": {
+    "form": "contract:ExchangeRateImportRequest",
+    "title": "Import currency exchange rates",
+    "system": [],
+    "show": [
+      "parmProviderId",
+      "parmExchangeRateTypeRecId",
+      "parmImportDateType",
+      "parmImportFromDate",
+      "parmImportToDate",
+      "parmShouldCreateNonexistentCurrencyPairs",
+      "parmShouldOverrideExistingRates",
+      "parmPreventImportOnNationalHoliday"
+    ],
+    "answer": [
+      "parmShouldCreateNonexistentCurrencyPairs"
+    ],
+    "explanation": "Create necessary currency pairs creates pairs that do not exist so their rates can be imported. Override existing exchange rates only replaces rates for dates that already have one, and the date fields control which days are imported, not what is created."
+  }
+}

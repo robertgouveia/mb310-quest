@@ -1,0 +1,303 @@
+{
+  "a2-004": {
+    "form": "LedgerParameters",
+    "system": [],
+    "show": [
+      "General_CheckVoucher",
+      "General_CheckContinuous",
+      "General_AbortErrorAccount",
+      "General_MaxRoundingDifferenceMST",
+      "General_AllowMultipleTransactionsWithinOneVoucher",
+      "RuleType",
+      "SourceDocumentType",
+      "TransferMode"
+    ],
+    "answer": [
+      "General_CheckVoucher"
+    ],
+    "explanation": "Check for voucher used set to Reject duplicate prevents the same voucher number being used with different transaction dates. Allow multiple transactions within one voucher is the One voucher switch, Check continuous numbers looks for gaps rather than reuse, and Transfer mode only controls how subledger entries are transferred."
+  },
+  "a2-005": {
+    "form": "LedgerJournalSetup",
+    "actions": [
+      "Accounts",
+      "PostControl"
+    ],
+    "show": [
+      "LedgerJournalName_JournalName",
+      "LedgerJournalName_Name",
+      "JournalType_JournalType",
+      "VoucherNumber_NumberSequenceTable",
+      "VoucherNumber_NewVoucher",
+      "VoucherNumber_VoucherAllocatedAtPosting",
+      "OffsetAccount",
+      "Posting_DetailSummary",
+      "Posting_CurrentOperationsTax",
+      "Currency_CurrencyCode"
+    ],
+    "answer": [
+      "VoucherNumber_VoucherAllocatedAtPosting"
+    ],
+    "values": {
+      "LedgerJournalName_JournalName": "GJ-US",
+      "JournalType_JournalType": "Daily"
+    }
+  },
+  "a2-009": {
+    "form": "TransactionTexts",
+    "show": [
+      "Description",
+      "LanguageId",
+      "TransactionText",
+      "TransactionTextParameterSetup_ReferenceTableLabel",
+      "TransactionTextParameterSetup_ReferenceFieldLabel"
+    ],
+    "answer": [
+      "LanguageId"
+    ],
+    "values": {
+      "Description": "Vendor - payment"
+    }
+  },
+  "a2-010": {
+    "form": "TransactionTexts",
+    "show": [
+      "Description",
+      "LanguageId",
+      "TransactionText",
+      "ParameterAdd",
+      "TransactionTextParameterSetup_ReferenceTableLabel",
+      "TransactionTextParameterSetup_ReferenceFieldLabel"
+    ],
+    "answer": [
+      "ParameterAdd",
+      "TransactionTextParameterSetup_ReferenceTableLabel",
+      "TransactionTextParameterSetup_ReferenceFieldLabel"
+    ],
+    "values": {
+      "Description": "Customer - invoice",
+      "LanguageId": "en-gb"
+    }
+  },
+  "a2-016": {
+    "form": "LedgerJournalControl",
+    "system": [],
+    "show": [
+      "Group_JournalName",
+      "Group_Name",
+      "JournalCompanyId",
+      "AccountType",
+      "LedgerCompanyId",
+      "DimensionHierarchy",
+      "DimensionAttribute",
+      "RangeFrom",
+      "RangeTo"
+    ],
+    "answer": [
+      "AccountType"
+    ],
+    "values": {
+      "Group_JournalName": "GJ-BANK",
+      "JournalCompanyId": "HAL",
+      "AccountType": "All"
+    }
+  },
+  "a2-017": {
+    "form": "LedgerJournalSetup",
+    "actions": [
+      "Accounts",
+      "PostControl"
+    ],
+    "show": [
+      "LedgerJournalName_JournalName",
+      "LedgerJournalName_Name",
+      "JournalType_JournalType",
+      "Approval_ApproveActive",
+      "Approval_ApproveGroupId",
+      "Blocking_BlockUserGroupId"
+    ],
+    "answer": [
+      "PostControl"
+    ],
+    "values": {
+      "LedgerJournalName_JournalName": "GJ-ACCR"
+    }
+  },
+  "a2-023": {
+    "form": "LedgerJournalSetup",
+    "actions": [
+      "Accounts",
+      "PostControl"
+    ],
+    "show": [
+      "LedgerJournalName_JournalName",
+      "LedgerJournalName_Name",
+      "JournalType_JournalType",
+      "Approval_ApproveActive",
+      "Approval_ApproveGroupId",
+      "ApprovalWorkflow_WorkflowApproval",
+      "ApprovalWorkflow_Configuration",
+      "Blocking_BlockUserGroupId"
+    ],
+    "answer": [
+      "Approval_ApproveGroupId"
+    ],
+    "values": {
+      "LedgerJournalName_JournalName": "GJ-CORR",
+      "Approval_ApproveActive": "Yes"
+    }
+  },
+  "a2-031": {
+    "form": "LedgerJournalTransDaily",
+    "actions": [
+      "PostJournal",
+      "PostJournalBatch",
+      "CheckJournal",
+      "CheckVoucher",
+      "SimulatePosting",
+      "TransactionReversalDialog"
+    ],
+    "show": [
+      "LedgerJournalTrans_TransDate",
+      "LedgerJournalTrans_Voucher",
+      "LedgerJournalTrans_AccountNum",
+      "LedgerJournalTrans_AmountCurDebit",
+      "LedgerJournalTrans_AmountCurCredit",
+      "LedgerJournalTrans_OffsetAccount",
+      "ReversingGroup_ReverseEntry",
+      "ReversingGroup_ReverseDate"
+    ],
+    "answer": [
+      "SimulatePosting"
+    ]
+  },
+  "a2-032": {
+    "form": "LedgerJournalTransDaily",
+    "actions": [
+      "PostJournal",
+      "CheckJournal",
+      "ButtonGetTransactions",
+      "ButtonDeleteTransactions"
+    ],
+    "show": [
+      "SaveVoucherTemplate",
+      "SelectVoucherTemplate",
+      "LedgerJournalTrans_TransDate",
+      "LedgerJournalTrans_AccountNum",
+      "LedgerJournalTrans_Txt",
+      "LedgerJournalTrans_AmountCurDebit",
+      "LedgerJournalTrans_AmountCurCredit",
+      "LedgerJournalTrans_OffsetAccount",
+      "LedgerJournalTrans_CurrencyCode"
+    ],
+    "answer": [
+      "SaveVoucherTemplate"
+    ],
+    "values": {
+      "LedgerJournalTrans_Txt": "Loan interest",
+      "LedgerJournalTrans_AmountCurDebit": "350.00",
+      "LedgerJournalTrans_CurrencyCode": "GBP"
+    },
+    "prompt": "Each month Halcyon records loan interest of GBP 350 (debit Interest expense, credit Interest payable). Tomás wants clerks to load the same accounts AND amounts with one click in any journal, without a periodic journal. After entering the voucher once, which line function do you use so it can be reused?"
+  },
+  "a2-039": {
+    "form": "LedgerJournalTable",
+    "system": [
+      "New",
+      "Delete",
+      "Open lines in Excel"
+    ],
+    "actions": [
+      "JournalLines",
+      "CheckJournal",
+      "Post"
+    ],
+    "show": [
+      "JournalNum",
+      "LedgerJournalTable_JournalName",
+      "LedgerJournalTable_Name_2",
+      "SalesTax_LedgerJournalInclTax",
+      "FixedExchRate"
+    ],
+    "answer": [
+      "system:Open lines in Excel"
+    ]
+  },
+  "a2-052": {
+    "form": "LedgerJournalTransPeriodic",
+    "show": [
+      "LedgerJournalTrans_TransDate",
+      "LedgerJournalTrans_AccountNum",
+      "LedgerJournalTrans_AmountCurDebit",
+      "LedgerJournalTrans_OffsetAccount",
+      "LedgerJournalTrans_FreqCode",
+      "LedgerJournalTrans_FreqValue",
+      "LedgerJournalTrans_LastTransferred"
+    ],
+    "answer": [
+      "LedgerJournalTrans_FreqValue"
+    ],
+    "values": {
+      "LedgerJournalTrans_FreqCode": "Months",
+      "LedgerJournalTrans_FreqValue": "1"
+    }
+  },
+  "a2-058": {
+    "form": "LedgerJournalTransDaily",
+    "actions": [
+      "PostJournal",
+      "CheckJournal",
+      "TransactionReversalDialog"
+    ],
+    "show": [
+      "LedgerJournalTrans_TransDate",
+      "LedgerJournalTrans_AccountNum",
+      "LedgerJournalTrans_Txt",
+      "LedgerJournalTrans_AmountCurDebit",
+      "LedgerJournalTrans_OffsetAccount",
+      "LedgerJournalTrans_ReverseEntry",
+      "LedgerJournalTrans_ReverseDate"
+    ],
+    "answer": [
+      "LedgerJournalTrans_ReverseEntry"
+    ],
+    "values": {
+      "LedgerJournalTrans_TransDate": "1/31/2027",
+      "LedgerJournalTrans_Txt": "Electricity accrual"
+    }
+  },
+  "a2-063": {
+    "form": "LedgerInterCompany",
+    "show": [
+      "OriginatingCompanyId",
+      "OriginatingAccounts_OriginatingDebitLedgerDimension",
+      "OriginatingAccounts_OriginatingCreditLedgerDimension",
+      "DestinationCompanyId",
+      "DestinationAccounts_DestinationDebitLedgerDimension",
+      "DestinationAccounts_DestinationCreditLedgerDimension",
+      "Journal_JournalName"
+    ],
+    "answer": [
+      "CreateReciprocalRelationship"
+    ],
+    "values": {
+      "OriginatingCompanyId": "HAL",
+      "DestinationCompanyId": "HALDE"
+    }
+  },
+  "a2-043": {
+    "form": "LedgerJournalParmPost",
+    "system": [],
+    "show": [
+      "Overview_LedgerJournalType",
+      "Overview_LedgerJournalId",
+      "LateSelection",
+      "TransferErrors",
+      "OK"
+    ],
+    "answer": [
+      "TransferErrors"
+    ],
+    "explanation": "Transfer errors lets valid vouchers post and moves vouchers that fail into a new journal; without it the whole journal fails. Late selection only changes when the journal query runs, and Select picks which journals are posted."
+  }
+}

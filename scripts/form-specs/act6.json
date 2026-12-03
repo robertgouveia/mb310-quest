@@ -1,0 +1,333 @@
+{
+  "a6-010": {
+    "form": "CustParameters",
+    "system": [],
+    "show": [
+      "CustParameters_CustTableChangeProposalIsEnabled",
+      "CustParameters_CustTableChangeProposalDataEntityBehavior",
+      "CustTableChangeProposalFieldEnablement_Field",
+      "CustTableChangeProposalFieldEnablement_IsEnabled"
+    ],
+    "answer": [
+      "CustTableChangeProposalFieldEnablement_IsEnabled"
+    ],
+    "values": {
+      "CustParameters_CustTableChangeProposalIsEnabled": "Yes",
+      "CustTableChangeProposalFieldEnablement_Field": "Credit limit"
+    },
+    "prompt": "Customer approvals are enabled. Sam wants only changes to the credit limit to require approval. The Credit limit row is selected in the field grid. What do you select?"
+  },
+  "a6-016": {
+    "form": "CustBankAccounts",
+    "show": [
+      "Grid_AccountID",
+      "Grid_Name",
+      "Identification_BankGroupId",
+      "Identification_RegistrationNum",
+      "Identification_SWIFTNo",
+      "Identification_BankIBAN",
+      "Identification_CurrencyCode",
+      "PaymentShow_CustPaymentTextCode",
+      "PaymentShow_MsgToBank"
+    ],
+    "answer": [
+      "Identification_BankIBAN"
+    ],
+    "values": {
+      "Grid_AccountID": "KESTREL-EUR",
+      "Identification_CurrencyCode": "EUR"
+    }
+  },
+  "a6-023": {
+    "form": "CustPosting",
+    "show": [
+      "Identification_PostingProfile",
+      "Description_Name",
+      "CustLedgerAccounts_AccountCode",
+      "CustLedgerAccounts_Num",
+      "CustLedgerAccounts_SumAccount",
+      "CustLedgerAccounts_LiabilitiesForDiscountAccount",
+      "TableRestrictions_Interest",
+      "TableRestrictions_CollectionLetter",
+      "Administration_PostingProfileClose"
+    ],
+    "answer": [
+      "Administration_PostingProfileClose"
+    ],
+    "values": {
+      "Identification_PostingProfile": "GEN"
+    },
+    "explanation": "Close selects the posting profile that transactions change to when they are settled in full. Interest and Collection letter control whether interest notes and letters are produced for customers on this profile, and the Setup grid holds the summary accounts."
+  },
+  "a6-024": {
+    "form": "CustParameters",
+    "system": [],
+    "show": [
+      "Posting_PostingProfile",
+      "Posting_AccountRevenue",
+      "Posting_AccountDisc",
+      "RateSource",
+      "Settlement_AutoSettle",
+      "CustParameters_UseSettlementPriority"
+    ],
+    "answer": [
+      "Posting_PostingProfile"
+    ],
+    "explanation": "The Posting profile field on the Ledger and sales tax tab is the default profile for new sales orders and free text invoices. Exchange rate type source only affects foreign currency revaluation, and the Settlement options decide how payments settle invoices."
+  },
+  "a6-029": {
+    "form": "CustFreeInvoice",
+    "show": [
+      "CVHeader_OrderAccount",
+      "CVHeader_InvoiceAccount",
+      "CustInvoiceLine_Description",
+      "CustInvoiceLine_LedgerAccount",
+      "CustInvoiceLine_TaxGroup",
+      "CustInvoiceLine_Quantity",
+      "CustInvoiceLine_UnitPrice",
+      "CustInvoiceLine_AmountCur"
+    ],
+    "answer": [
+      "DistributeAmounts"
+    ],
+    "values": {
+      "CVHeader_OrderAccount": "BRIGHT-01",
+      "CustInvoiceLine_Description": "Consulting"
+    }
+  },
+  "a6-030": {
+    "form": "CustRecurrenceInvoice",
+    "show": [
+      "GridCustRecurrenceInvoiceSetup_CustInvoiceTemplate",
+      "CustRecurrenceInvoiceGroup_StartDate",
+      "CustRecurrenceInvoiceSetup_CeilingAmount",
+      "CustRecurrenceInvoice_RecurrencePattern",
+      "CustRecurrenceInvoiceSetup_Interval",
+      "DefaultFromRadioButton"
+    ],
+    "answer": [
+      "CustRecurrenceInvoiceSetup_CeilingAmount"
+    ],
+    "values": {
+      "CustRecurrenceInvoice_RecurrencePattern": "Monthly",
+      "CustRecurrenceInvoiceSetup_Interval": "1"
+    },
+    "explanation": "Maximum cumulative amount stops invoice generation once the total billed with the template reaches the cap, so here generation stops after the twelfth invoice. Billing start date and the recurrence pattern only schedule the invoices and don't track the amount billed."
+  },
+  "a6-036": {
+    "form": "SalesCopying",
+    "system": [],
+    "show": [
+      "editReasonCode",
+      "QtyFactor",
+      "ReverseSign",
+      "CopyMarkup",
+      "RecalculateAmount",
+      "CopyPrecisely",
+      "DeleteLines",
+      "CustInvoiceJour_InvoiceNum"
+    ],
+    "answer": [
+      "CopyMarkup"
+    ],
+    "values": {
+      "QtyFactor": "1.00",
+      "ReverseSign": "Yes"
+    }
+  },
+  "a6-037": {
+    "form": "SalesEditLines",
+    "system": [],
+    "show": [
+      "specQty",
+      "lateSelection",
+      "Print_Combo",
+      "CreditMax",
+      "SumBy",
+      "Choose",
+      "buttonReArrange",
+      "ButtonBatch",
+      "OK"
+    ],
+    "answer": [
+      "SumBy"
+    ],
+    "values": {
+      "specQty": "Packing slip"
+    }
+  },
+  "a6-043": {
+    "form": "SalesEditLines",
+    "system": [],
+    "show": [
+      "specQty",
+      "lateSelection",
+      "Print_Combo",
+      "SumBy",
+      "Choose",
+      "buttonReArrange",
+      "ButtonBatch",
+      "OK"
+    ],
+    "answer": [
+      "ButtonBatch"
+    ],
+    "values": {
+      "lateSelection": "Yes"
+    }
+  },
+  "a6-049": {
+    "form": "CustParameters",
+    "system": [],
+    "show": [
+      "CustParameters_CustUseBillingClassification_PSN",
+      "Project_EnableProject",
+      "CustParameters_CustTableChangeProposalIsEnabled",
+      "CustParameters_UseSettlementPriority"
+    ],
+    "answer": [
+      "CustParameters_CustUseBillingClassification_PSN"
+    ]
+  },
+  "a6-055": {
+    "form": "CustPaymMode",
+    "show": [
+      "GridOverview_PaymMode",
+      "GridOverview_Name",
+      "GridOverview_PaymStatus",
+      "GridOverview_PaymSumBy",
+      "GridOverview_PaymentType",
+      "CustPaymModeTable_AccountType",
+      "PaymentAccount",
+      "BankTransType",
+      "FurtherPosting",
+      "InterCoAccount"
+    ],
+    "answer": [
+      "FurtherPosting"
+    ],
+    "values": {
+      "GridOverview_PaymMode": "CHEQUE"
+    }
+  },
+  "a6-056": {
+    "form": "CustPaymMode",
+    "show": [
+      "GridOverview_PaymMode",
+      "GridOverview_Name",
+      "PaymControlCheckbox",
+      "PaymControlDescription",
+      "Group_BankCustPaymIdTable",
+      "FileFormats_UseGERConfiguration",
+      "FileFormats_ERFormatMappingID"
+    ],
+    "answer": [
+      "PaymControlCheckbox"
+    ],
+    "values": {
+      "GridOverview_PaymMode": "CASH",
+      "PaymControlDescription": "Deposit slip is mandatory"
+    },
+    "prompt": "For method of payment CASH, every payment must be included on a deposit slip, and posting must fail if it is not. On the Payment control FastTab the Deposit slip is mandatory row is selected. Which control do you use?",
+    "explanation": "Payment control lists validation rules, each with an Enabled check box; enabling Deposit slip is mandatory makes posting check that the payment is on a deposit slip. Payment ID type only formats payment IDs, and the File formats FastTab controls electronic files, not validation."
+  },
+  "a6-061": {
+    "form": "MarkupTable",
+    "show": [
+      "MarkupTable_TaxItemGroup",
+      "MarkupTable_MCRProRate",
+      "CustType",
+      "CustPosting",
+      "CustAccount",
+      "VendType",
+      "VendPosting",
+      "VendAccount"
+    ],
+    "answer": [
+      "CustType"
+    ],
+    "prompt": "For charges code FREIGHT, the customer pays the charge, so it must be added to the customer's balance and credited to freight income. Which field controls posting to the customer's account?",
+    "explanation": "Setting Debit type to Customer/Vendor adds the charge to the customer's account, while the credit side posts to a ledger account for freight income. Debit posting and Debit account are used only when the type is Ledger account, and Prorate only spreads the charge over lines."
+  },
+  "a6-062": {
+    "form": "MarkupAutoSetup",
+    "show": [
+      "HeadingLine",
+      "Grid_AccountCode",
+      "Grid_AccountRe",
+      "MarkupAutoTable_DlvModeCode",
+      "MarkupAutoLine_CurrencyCode",
+      "MarkupAutoLine_MarkupCode",
+      "MarkupAutoLine_MarkupCategory",
+      "MarkupAutoLine_Value",
+      "MarkupAutoLine_FromAmount",
+      "MarkupAutoLine_ToAmount",
+      "MarkupAutoLine_Keep"
+    ],
+    "answer": [
+      "MarkupAutoLine_FromAmount",
+      "MarkupAutoLine_ToAmount"
+    ],
+    "multi": true,
+    "values": {
+      "MarkupAutoLine_MarkupCode": "FREIGHT",
+      "MarkupAutoLine_MarkupCategory": "Fixed"
+    }
+  },
+  "a6-069": {
+    "form": "LedgerJournalTransCustPaym",
+    "show": [
+      "ButtonSettlement",
+      "MarkInvoiceLine",
+      "LedgerJournalTrans_TransDate",
+      "LedgerJournalTrans_AccountNum",
+      "LedgerJournalTrans_MarkedInvoice",
+      "LedgerJournalTrans_AmountCurCredit",
+      "LedgerJournalTrans_PaymMode1",
+      "LedgerJournalTrans_PaymentReference",
+      "LedgerJournalTrans_OffsetAccount"
+    ],
+    "answer": [
+      "ButtonSettlement"
+    ],
+    "values": {
+      "LedgerJournalTrans_AccountNum": "BRIGHT-01"
+    },
+    "explanation": "Settle transactions opens the open invoices for the customer so you can mark the ones the payment pays and the amount to settle. Settle invoice lines settles at line level for invoices that support it, and the Invoice field only identifies one invoice to default the customer."
+  },
+  "a6-075": {
+    "form": "MCRHoldCodeTable",
+    "show": [
+      "MCRHoldCodeTable_MCRHoldCode",
+      "MCRHoldCodeTable_MCRHoldCodeDescription",
+      "ReferenceGroup",
+      "MCRHoldCodeTable_MCRDefaultSOHoldCode",
+      "MCRHoldCodeTable_MCRUnReserve"
+    ],
+    "answer": [
+      "MCRHoldCodeTable_MCRUnReserve"
+    ],
+    "values": {
+      "MCRHoldCodeTable_MCRHoldCode": "CALLBACK"
+    }
+  },
+  "a6-082": {
+    "form": "runbase:CustExchAdj",
+    "title": "Foreign currency revaluation",
+    "system": [],
+    "show": [
+      "dialogExchPrinciple",
+      "dialogPostingDate",
+      "dialogExchRateDate",
+      "dialogPostingSpec",
+      "dialogDimSpec",
+      "dialogPrint",
+      "dialogTransExchAdjTxt"
+    ],
+    "answer": [
+      "dialogDimSpec"
+    ],
+    "prompt": "Revaluation entries must carry the same financial dimensions as the invoices being revalued, so gains and losses land on the right departments. Which field do you set to Posting?",
+    "explanation": "Dimension = Posting uses the dimensions of the transaction being revalued; Table would use the customer's dimensions and None posts none. Use posting profile from decides the AR main account, not the dimensions."
+  }
+}

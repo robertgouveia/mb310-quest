@@ -1,0 +1,133 @@
+{
+  "a9-007": {
+    "form": "BudgetParameters",
+    "system": [],
+    "show": [
+      "Budget_CashFlowForecastPeriodAllocationKey",
+      "Budget_IsAllowTransferRuleEnabled",
+      "BudgetGroup_DisplayLegacyBudgetAnalysis",
+      "BudgetGroup_DeriveAccountStructureFromCombination",
+      "BudgetParameters_LedgerJournalName"
+    ],
+    "answer": [
+      "Budget_IsAllowTransferRuleEnabled"
+    ]
+  },
+  "a9-008": {
+    "form": "BudgetTransactionCode",
+    "show": [
+      "CodeGrid_Name",
+      "CodeGrid_Description",
+      "CodeGrid_BudgetTransactionType",
+      "CodeGrid_IsDefault"
+    ],
+    "answer": [
+      "CodeGrid_BudgetTransactionType"
+    ],
+    "values": {
+      "CodeGrid_Name": "XFER"
+    },
+    "explanation": "The Budget type (Original budget, Transfer, Revision and so on) determines how entries using the code behave, including whether transfer rules apply. Set as default code only makes it the default for new entries, and the code and description are just identifiers."
+  },
+  "a9-015": {
+    "form": "BudgetTransaction",
+    "show": [
+      "Select_BudgetTransactionCode",
+      "AllocateByPeriodButtonLinesActions",
+      "AllocateByTermButtonLinesActions",
+      "BudgetLineGrid_Date",
+      "BudgetLineGrid_AccountStructure",
+      "BudgetLineGrid_BudgetSegmentedEntry",
+      "BudgetLineGrid_Amount",
+      "BudgetLineGrid_Currency"
+    ],
+    "answer": [
+      "AllocateByPeriodButtonLinesActions"
+    ],
+    "values": {
+      "BudgetLineGrid_Amount": "240,000.00",
+      "BudgetLineGrid_Currency": "GBP"
+    }
+  },
+  "a9-031": {
+    "form": "BudgetControlConfiguration",
+    "system": [],
+    "show": [
+      "AccountStructure",
+      "DefaultInterval",
+      "DefaultBudgetCycleTimeSpan",
+      "DefaultResponsibleUser",
+      "DefaultThresholdPercent",
+      "WarnOnOverBudgetThreshold",
+      "SubtractAmounts_SubtractActualExpenditures",
+      "SubtractAmounts_SubtractUnpostedActualExpenditures",
+      "SubtractAmounts_SubtractEncumbrances"
+    ],
+    "answer": [
+      "DefaultInterval"
+    ],
+    "values": {
+      "DefaultThresholdPercent": "90"
+    },
+    "explanation": "On Define parameters the Budget control interval (Fiscal year, Fiscal year to date, Fiscal period, Quarterly) and the budget threshold are copied to new rules and groups. The account structure decides what is controlled, and the Amounts to subtract toggles decide what reduces the available budget."
+  },
+  "a9-032": {
+    "form": "BudgetControlConfiguration",
+    "system": [],
+    "show": [
+      "AccountStructure",
+      "DefaultInterval",
+      "MainAccountsSelectAllButton",
+      "MainAccountsClearAllButton",
+      "SelectMainAccount",
+      "MainAccount_MainAccountId",
+      "MainAccount_Name",
+      "SelectUserGroup"
+    ],
+    "answer": [
+      "SelectMainAccount"
+    ],
+    "values": {
+      "MainAccount_MainAccountId": "600120",
+      "MainAccount_Name": "Freight",
+      "SelectMainAccount": "Yes"
+    },
+    "prompt": "Budget control dimensions are Business unit and Department only. Halcyon wants every expense account checked except freight account 600120, which buyers use through the FREIGHT procurement category. With the 600120 row selected, which control do you change?",
+    "explanation": "When Main account is not a budget control dimension, the Select main accounts tab decides which accounts are checked, so you clear Select main account on 600120 and leave the others selected. Clear all would deselect every account, and the message levels tab only suppresses warnings."
+  },
+  "a9-037": {
+    "form": "BudgetControlConfiguration",
+    "system": [],
+    "show": [
+      "ActivateConfigurationButton",
+      "LastActivatedDate",
+      "LastActivatedBy",
+      "EnableBudgetControlButton",
+      "DisableBudgetControlButton",
+      "BudgetControlRule_Interval",
+      "BudgetControlRule_ThresholdPercent"
+    ],
+    "answer": [
+      "ActivateConfigurationButton"
+    ]
+  },
+  "a9-022": {
+    "form": "BudgetBalancesActualsByFocus",
+    "system": [],
+    "show": [
+      "DimensionFocus",
+      "BudgetModelId",
+      "BudgetTransactionStatus",
+      "StartDate",
+      "EndDate",
+      "BudgetTmpBalancesActuals_DimensionFocus",
+      "BudgetTmpBalancesActuals_RevisedAmount",
+      "BudgetTmpBalancesActuals_LedgerAmount",
+      "BudgetTmpBalancesActuals_Variance"
+    ],
+    "answer": [
+      "PeriodBalances"
+    ],
+    "prompt": "On the Actual vs. budget inquiry, which button shows the budget and actual amounts spread across fiscal periods for the selected line?"
+  }
+}

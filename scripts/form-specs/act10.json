@@ -1,0 +1,445 @@
+{
+  "a10-006": {
+    "form": "AssetGroup",
+    "actions": [
+      "AssetGroupBookSetupBooks"
+    ],
+    "show": [
+      "Identification_GroupId",
+      "Description_Name",
+      "Type_MajorType",
+      "Property_Location",
+      "Numbersequence_AutoNumber",
+      "Numbersequence_AutoNumberSequenceTable",
+      "Numbersequence_BarcodeNumberSequenceTable",
+      "Factors_ReplacementCostFactor",
+      "Factors_InsuredValueFactor"
+    ],
+    "answer": [
+      "Factors_ReplacementCostFactor"
+    ],
+    "values": {
+      "Identification_GroupId": "VEH",
+      "Description_Name": "Vehicles",
+      "Numbersequence_AutoNumber": "Yes",
+      "Numbersequence_AutoNumberSequenceTable": "FA_VEH",
+      "Factors_ReplacementCostFactor": "0",
+      "Factors_InsuredValueFactor": "0"
+    }
+  },
+  "a10-007": {
+    "form": "AssetGroup",
+    "actions": [
+      "AssetGroupBookSetupBooks"
+    ],
+    "show": [
+      "Identification_GroupId",
+      "Description_Name",
+      "Type_MajorType",
+      "Numbersequence_AutoNumber",
+      "Numbersequence_AutoNumberSequenceTable",
+      "Factors_ReplacementCostFactor",
+      "Factors_InsuredValueFactor"
+    ],
+    "answer": [
+      "AssetGroupBookSetupBooks"
+    ],
+    "values": {
+      "Identification_GroupId": "FORK",
+      "Description_Name": "Forklifts",
+      "Numbersequence_AutoNumber": "No"
+    }
+  },
+  "a10-015": {
+    "form": "AssetPosting",
+    "show": [
+      "TransType",
+      "AssetledgerAccounts_BookId",
+      "AssetLedgerAccounts_AccountCode",
+      "AssetledgerAccounts_AssetLedgerAccount",
+      "AssetledgerAccounts_AssetLedgerOffsetAccount",
+      "AssetSoldScrapComboBox",
+      "AssetDisposalParameters_PostValue",
+      "AssetDisposalParameters_ValueType",
+      "AssetDisposalParameters_Account",
+      "AssetDisposalParameters_OffsetAccount",
+      "AddButton",
+      "RemoveButton"
+    ],
+    "answer": [
+      "AssetledgerAccounts_AssetLedgerOffsetAccount"
+    ],
+    "values": {
+      "TransType": "Acquisition",
+      "AssetledgerAccounts_BookId": "CORP",
+      "AssetLedgerAccounts_AccountCode": "All",
+      "AssetledgerAccounts_AssetLedgerAccount": "180100",
+      "AssetSoldScrapComboBox": "Sale",
+      "AssetDisposalParameters_ValueType": "All"
+    }
+  },
+  "a10-022": {
+    "form": "AssetParameters",
+    "show": [
+      "Depreciation_CapitalizationThreshold",
+      "Depreciation_IsAutomaticPosting",
+      "PostDisposalTransactionsInDetail",
+      "Depreciation_MultiAcquisition",
+      "PurchaseOrders_AssetAllowAcqPostingPO",
+      "PurchaseOrders_AssetUserGroupIdPostPO",
+      "PurchaseOrders_AssetAllowCreate",
+      "PurchaseOrders_AssetAllowAutoCreate",
+      "LockAssetPosting"
+    ],
+    "answer": [
+      "PurchaseOrders_AssetAllowCreate"
+    ],
+    "values": {
+      "Depreciation_CapitalizationThreshold": "1000.00",
+      "Depreciation_IsAutomaticPosting": "Yes",
+      "PostDisposalTransactionsInDetail": "No",
+      "Depreciation_MultiAcquisition": "Yes",
+      "PurchaseOrders_AssetAllowAcqPostingPO": "Yes",
+      "PurchaseOrders_AssetUserGroupIdPostPO": "No",
+      "PurchaseOrders_AssetAllowCreate": "No",
+      "PurchaseOrders_AssetAllowAutoCreate": "No"
+    }
+  },
+  "a10-023": {
+    "form": "AssetParameters",
+    "show": [
+      "Depreciation_CapitalizationThreshold",
+      "Depreciation_IsAutomaticPosting",
+      "PostDisposalTransactionsInDetail",
+      "PurchaseOrders_AssetAllowAcqPostingPO",
+      "PurchaseOrders_AssetAllowCreate",
+      "ProposalPostingGrid_JournalName",
+      "LockAssetPosting",
+      "IsDisposalSameYear"
+    ],
+    "answer": [
+      "LockAssetPosting"
+    ],
+    "values": {
+      "Depreciation_CapitalizationThreshold": "1000.00",
+      "Depreciation_IsAutomaticPosting": "Yes",
+      "PostDisposalTransactionsInDetail": "No",
+      "PurchaseOrders_AssetAllowAcqPostingPO": "Yes",
+      "PurchaseOrders_AssetAllowCreate": "Yes",
+      "ProposalPostingGrid_JournalName": "FADep"
+    }
+  },
+  "a10-029": {
+    "form": "AssetBookTable",
+    "actions": [
+      "AssetGroupBookSetupGroup"
+    ],
+    "show": [
+      "Identification_BookId",
+      "Description_Description",
+      "Setup_CurrentOperationsTax",
+      "Setup_FiscalCalendarID",
+      "Depreciation_Depreciation",
+      "Depreciation_DepreciationProfile",
+      "Depreciation_DepreciationAltProfile",
+      "Depreciation_IsTrueUpDepreciation",
+      "Setup_IsPositiveDepreciation",
+      "Setup_NegativeNetBookValue",
+      "Setup_ExceedingNetBookValue"
+    ],
+    "answer": [
+      "Setup_IsPositiveDepreciation"
+    ],
+    "values": {
+      "Identification_BookId": "GRANT",
+      "Description_Description": "Grant-funded assets",
+      "Setup_CurrentOperationsTax": "Current",
+      "Depreciation_Depreciation": "Yes",
+      "Depreciation_DepreciationProfile": "SL",
+      "Depreciation_IsTrueUpDepreciation": "No",
+      "Setup_IsPositiveDepreciation": "No",
+      "Setup_NegativeNetBookValue": "No"
+    }
+  },
+  "a10-037": {
+    "form": "AssetDepreciationProfile",
+    "show": [
+      "Identification_Profile",
+      "Identification_Name",
+      "Method",
+      "DepreciationYear",
+      "Percentage",
+      "Interval",
+      "EndDependOnServiceLife",
+      "Interval",
+      "Method",
+      "Percentage"
+    ],
+    "answer": [
+      "DepreciationYear"
+    ],
+    "values": {
+      "Identification_Profile": "SL-US",
+      "Identification_Name": "Straight line, US",
+      "Method": "Straight line service life",
+      "DepreciationYear": "Calendar",
+      "EndDependOnServiceLife": "No"
+    },
+    "explanation": "Calendar always assumes January-December. Selecting Fiscal in Depreciation year uses the fiscal calendar and makes Fiscal period available in Interval. Changing Interval alone can't offer Fiscal period while the year is Calendar."
+  },
+  "a10-042": {
+    "form": "AssetTable",
+    "actions": [
+      "AssetBook",
+      "AssetHub",
+      "AssetChangeGroup"
+    ],
+    "show": [
+      "Identification_AssetGroup",
+      "Identification_AssetId",
+      "Description_Name",
+      "Quantity_Quantity",
+      "Quantity_UnitOfMeasure",
+      "Quantity_UnitCost",
+      "Mainasset_MainAssetId",
+      "Policy_InsuredValue",
+      "Policy_AssetReplaceCost"
+    ],
+    "answer": [
+      "Quantity_Quantity"
+    ],
+    "values": {
+      "Identification_AssetGroup": "FURN",
+      "Identification_AssetId": "FURN-0021",
+      "Description_Name": "Boardroom chairs"
+    }
+  },
+  "a10-043": {
+    "form": "AssetBook",
+    "actions": [
+      "AssetTrans",
+      "Functions"
+    ],
+    "show": [
+      "BookId",
+      "StatusBox",
+      "Depreciation",
+      "Acquisition_AcquisitionDate",
+      "Acquisition_AcquisitionPrice",
+      "UsedFromDate",
+      "DepreciationStartDate",
+      "ServiceLife",
+      "DepreciationProfileId"
+    ],
+    "answer": [
+      "UsedFromDate",
+      "DepreciationStartDate"
+    ],
+    "multi": true,
+    "values": {
+      "BookId": "CORP",
+      "StatusBox": "Open",
+      "Depreciation": "Yes",
+      "Acquisition_AcquisitionDate": "2026-07-01",
+      "Acquisition_AcquisitionPrice": "10000.00",
+      "UsedFromDate": "2026-12-31",
+      "DepreciationStartDate": "2026-12-31",
+      "ServiceLife": "1",
+      "DepreciationProfileId": "SL-Q"
+    }
+  },
+  "a10-050": {
+    "form": "AssetGroupBookSetup",
+    "show": [
+      "AssetGroupBookSetup_BookId",
+      "Depreciation_Depreciation",
+      "Depreciation_ServiceLife",
+      "Depreciation_LifeTime",
+      "Depreciation_DepreciationConvention"
+    ],
+    "answer": [
+      "Depreciation_LifeTime"
+    ],
+    "values": {
+      "AssetGroupBookSetup_BookId": "CORP",
+      "Depreciation_Depreciation": "Yes",
+      "Depreciation_ServiceLife": "8"
+    }
+  },
+  "a10-057": {
+    "form": "CustFreeInvoice",
+    "actions": [
+      "ButtonCustPostInvoiceJob",
+      "ButtonCustInvoiceJournal"
+    ],
+    "show": [
+      "CVHeader_OrderAccount",
+      "CVHeader_InvoiceAccount",
+      "CVHeader_InvoiceDate",
+      "CVHeader_CurrencyCode",
+      "CustInvoiceLine_Description",
+      "CustInvoiceLine_LedgerAccount",
+      "CustInvoiceLine_AmountCur",
+      "FixedAssets_AssetId",
+      "FixedAssets_AssetBookId"
+    ],
+    "answer": [
+      "FixedAssets_AssetId"
+    ],
+    "values": {
+      "CVHeader_OrderAccount": "C-0450",
+      "CVHeader_InvoiceAccount": "C-0450",
+      "CVHeader_InvoiceDate": "2026-06-30",
+      "CVHeader_CurrencyCode": "GBP",
+      "CustInvoiceLine_Description": "Sale of van VEH-0012",
+      "CustInvoiceLine_AmountCur": "15000.00"
+    }
+  },
+  "a10-065": {
+    "form": "PurchTable",
+    "actions": [
+      "buttonConfirm"
+    ],
+    "show": [
+      "PurchLine_ItemId",
+      "PurchLine_PurchQtyGrid",
+      "PurchLine_PurchPriceGrid",
+      "FixedAssets_AssetId",
+      "FixedAssets_AssetBookId",
+      "ProjSubConLine_TransClass",
+      "FixedAssets_CreateFixedAsset",
+      "FixedAssets_AssetGroup",
+      "LineStripNew",
+      "LineStripDelete"
+    ],
+    "answer": [
+      "FixedAssets_CreateFixedAsset",
+      "FixedAssets_AssetGroup"
+    ],
+    "multi": true,
+    "values": {
+      "PurchLine_ItemId": "PRESS-200",
+      "PurchLine_PurchQtyGrid": "1",
+      "PurchLine_PurchPriceGrid": "85000.00",
+      "FixedAssets_CreateFixedAsset": "No"
+    }
+  },
+  "a10-072": {
+    "form": "LedgerJournalTransAssetBudget",
+    "actions": [
+      "buttonProposal",
+      "buttonCheckJournal",
+      "buttonPostJournal"
+    ],
+    "show": [
+      "LedgerJournalTrans_AssetBudgetModel",
+      "LedgerJournalTrans_AssetTransType",
+      "LedgerJournalTrans_TransDate",
+      "AccountDimension",
+      "LedgerJournalTrans_AmountCurDebit",
+      "LedgerJournalTrans_AmountCurCredit",
+      "LedgerJournalTrans_AssetBookId",
+      "OffsetAccountDimension"
+    ],
+    "answer": [
+      "LedgerJournalTrans_AssetBudgetModel"
+    ],
+    "values": {
+      "LedgerJournalTrans_AssetTransType": "Acquisition",
+      "LedgerJournalTrans_TransDate": "2027-03-31",
+      "AccountDimension": "MACH-0009",
+      "LedgerJournalTrans_AmountCurDebit": "120000.00",
+      "LedgerJournalTrans_AssetBookId": "CORP"
+    }
+  },
+  "a10-079": {
+    "form": "AssetProposalDepreciation",
+    "show": [
+      "JournalName",
+      "PostingLayerString",
+      "ToDateControl",
+      "SummarizedDepreciationControl",
+      "PostJournalControl",
+      "OKButton"
+    ],
+    "answer": [
+      "SummarizedDepreciationControl"
+    ],
+    "values": {
+      "JournalName": "FADep",
+      "PostingLayerString": "Current",
+      "ToDateControl": "2026-03-31",
+      "SummarizedDepreciationControl": "No",
+      "PostJournalControl": "No"
+    }
+  },
+  "a10-085": {
+    "form": "LedgerJournalTransAsset",
+    "actions": [
+      "Proposals",
+      "buttonCheckJournal",
+      "PostJournal"
+    ],
+    "show": [
+      "LedgerJournalTrans_TransDate",
+      "AccountDimension",
+      "LedgerJournalTrans_Txt",
+      "LedgerJournalTrans_AmountCurDebit",
+      "LedgerJournalTrans_AmountCurCredit",
+      "OffsetAccountDimension",
+      "LedgerJournalTrans_AssetTransType",
+      "LedgerJournalTrans_AssetBookId",
+      "FinancialDimension"
+    ],
+    "answer": [
+      "LedgerJournalTrans_AssetTransType"
+    ],
+    "values": {
+      "LedgerJournalTrans_TransDate": "2026-09-30",
+      "AccountDimension": "MACH-0002",
+      "LedgerJournalTrans_Txt": "Failed inspection",
+      "LedgerJournalTrans_AssetBookId": "CORP"
+    }
+  },
+  "a10-092": {
+    "form": "AssetSplit",
+    "show": [
+      "FromAssetId",
+      "FromBookId",
+      "ToAssetId",
+      "ToBookId",
+      "TransDate",
+      "Percent",
+      "JournalName",
+      "Ok"
+    ],
+    "answer": [
+      "Percent"
+    ],
+    "values": {
+      "FromAssetId": "RACK-0001",
+      "ToAssetId": "RACK-0002"
+    },
+    "system": []
+  },
+  "a10-099": {
+    "form": "AssetBookTable",
+    "actions": [
+      "AssetGroupBookSetupGroup"
+    ],
+    "show": [
+      "Identification_BookId",
+      "Setup_CurrentOperationsTax",
+      "GridDerived_BookIdDerived",
+      "GridDerived_AssetTransType"
+    ],
+    "answer": [
+      "GridDerived_AssetTransType"
+    ],
+    "values": {
+      "Identification_BookId": "CORP",
+      "Setup_CurrentOperationsTax": "Current",
+      "GridDerived_BookIdDerived": "TAX"
+    }
+  }
+}

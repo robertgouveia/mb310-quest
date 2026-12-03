@@ -1,0 +1,216 @@
+{
+  "a11-006": {
+    "form": "LedgerCalendar",
+    "show": [
+      "YearFilter",
+      "FiscalCalendarPeriod_Name1",
+      "LedgerFiscalCalendarPeriod_Ledger",
+      "LedgerFiscalCalendarPeriod_Status",
+      "UpdateMultiModuleAccess",
+      "UpdateMultiPeriodStatus"
+    ],
+    "answer": [
+      "UpdateMultiModuleAccess"
+    ],
+    "values": {
+      "YearFilter": "2027",
+      "FiscalCalendarPeriod_Name1": "Period 5",
+      "LedgerFiscalCalendarPeriod_Ledger": "HAL-UK",
+      "LedgerFiscalCalendarPeriod_Status": "Open"
+    }
+  },
+  "a11-011": {
+    "form": "LedgerPeriodCloseConfiguration",
+    "show": [
+      "PeriodCloseTemplateName",
+      "LedgerPeriodCloseTemplateTask_DueTime",
+      "LedgerPeriodCloseProject_Name",
+      "LedgerPeriodCloseProject_SourceTemplate",
+      "LedgerPeriodCloseProject_EndDate",
+      "LedgerPeriodCloseProject_Calendar"
+    ],
+    "answer": [
+      "LedgerPeriodCloseProject_EndDate"
+    ],
+    "values": {
+      "PeriodCloseTemplateName": "MONTH-END",
+      "LedgerPeriodCloseTemplateTask_DueTime": "17:00",
+      "LedgerPeriodCloseProject_Name": "FEB-27",
+      "LedgerPeriodCloseProject_SourceTemplate": "MONTH-END",
+      "LedgerPeriodCloseProject_EndDate": "2/28/2027",
+      "LedgerPeriodCloseProject_Calendar": "HAL-UK-WORKDAYS"
+    }
+  },
+  "a11-019": {
+    "form": "MainAccount",
+    "show": [
+      "DetailAccountNum",
+      "Ledger_Type",
+      "Currency_ExchangeAdjusted",
+      "Currency_ExchangeAdjustmentRateType",
+      "FinancialReportingCurrencyTranslation_FinancialReportingExchangeRateType",
+      "FinancialReportingTranslationType"
+    ],
+    "answer": [
+      "Currency_ExchangeAdjustmentRateType"
+    ],
+    "values": {
+      "DetailAccountNum": "182000",
+      "Ledger_Type": "Balance sheet",
+      "Currency_ExchangeAdjusted": "Yes",
+      "Currency_ExchangeAdjustmentRateType": "Default",
+      "FinancialReportingCurrencyTranslation_FinancialReportingExchangeRateType": "Default",
+      "FinancialReportingTranslationType": "Transaction date"
+    }
+  },
+  "a11-025": {
+    "form": "LedgerSettlementEnhanced",
+    "system": [],
+    "actions": [
+      "Settle",
+      "ReverseSettle",
+      "LedgerTransSettlementAccount",
+      "UnmarkDropDown",
+      "ReviewCrossYearButton"
+    ],
+    "show": [
+      "DateInterval",
+      "FromDate",
+      "ToDate",
+      "DimensionSetName",
+      "DisplayTransactions",
+      "MarkSelected",
+      "SelectedAmountAccountingCurrency",
+      "BalanceAmountAccountingCurrency",
+      "Marked"
+    ],
+    "answer": [
+      "Settle"
+    ],
+    "values": {
+      "BalanceAmountAccountingCurrency": "0.00"
+    },
+    "prompt": "Four lines are marked on account 199900 and the Marked total shows 0.00. Which button completes the settlement?",
+    "explanation": "When the marked total is zero, Settle marked transactions changes the status to Settled. Mark selected has already been done, Display transactions only refreshes the grid, and Ledger settlement accounts maintains which accounts can be settled."
+  },
+  "a11-030": {
+    "form": "LedgerParameters",
+    "show": [
+      "YearEnding_PeriodClosingPosting",
+      "YearEnding_YearClosed",
+      "LedgerParameters_EnableAdvAwarenessOption"
+    ],
+    "answer": [
+      "YearEnding_PeriodClosingPosting"
+    ],
+    "values": {
+      "YearEnding_PeriodClosingPosting": "No",
+      "YearEnding_YearClosed": "No",
+      "LedgerParameters_EnableAdvAwarenessOption": "Yes"
+    }
+  },
+  "a11-031": {
+    "form": "LedgerFiscalCloseGroup",
+    "show": [
+      "LedgerFiscalCloseGroup_Name",
+      "LedgerFiscalCloseGroup_FiscalCalendar1",
+      "Ledger_Name",
+      "TransferBalanceSheetDimensions"
+    ],
+    "answer": [
+      "TransferBalanceSheetDimensions"
+    ],
+    "values": {
+      "LedgerFiscalCloseGroup_Name": "HAL-GROUP",
+      "LedgerFiscalCloseGroup_FiscalCalendar1": "HAL-CAL",
+      "Ledger_Name": "HAL-UK",
+      "TransferBalanceSheetDimensions": "No"
+    }
+  },
+  "a11-049": {
+    "form": "OMLegalEntity",
+    "show": [
+      "OMLegalEntity_DataArea",
+      "ForeignOrganization_RU_RAlienCorpCountry",
+      "CompanyInfo_IsConsolidationCompany",
+      "CompanyInfo_IsEliminationCompany"
+    ],
+    "answer": [
+      "CompanyInfo_IsEliminationCompany"
+    ],
+    "values": {
+      "OMLegalEntity_DataArea": "HAL-ELIM",
+      "ForeignOrganization_RU_RAlienCorpCountry": "GBR",
+      "CompanyInfo_IsConsolidationCompany": "No",
+      "CompanyInfo_IsEliminationCompany": "No"
+    }
+  },
+  "a11-057": {
+    "form": "LedgerConsolidateTemplate",
+    "show": [
+      "HeaderPane_Name",
+      "HeaderPane_Description",
+      "LegalEntity_Company",
+      "LegalEntity_Proportion",
+      "LegalEntity_ProfitLossBalance",
+      "Elimination_Rule",
+      "CurrencyTranslation_ConsolidateAmountSource"
+    ],
+    "answer": [
+      "LegalEntity_Proportion"
+    ],
+    "values": {
+      "HeaderPane_Name": "HAL-GRP",
+      "LegalEntity_Company": "HAL-DE",
+      "LegalEntity_Proportion": "100"
+    },
+    "explanation": "On the Legal entities FastTab, a Share below 100% rolls up only that percentage of the source legal entity to the consolidation company. Account type of conversion differences handles translation differences, and the elimination and currency translation settings do not apply ownership."
+  },
+  "a11-058": {
+    "form": "LedgerConsolidateHistWithTemplate",
+    "title": "Consolidate online",
+    "system": [],
+    "actions": [
+      "ConsolidateTemplate",
+      "LedgerConsolidateWithTemplate",
+      "MarkReviewed"
+    ],
+    "show": [
+      "RerunConsolidation",
+      "LedgerConsolidateHistDelete",
+      "LedgerConsolidateTimelineDialog",
+      "ShowReversed",
+      "Grid_ProcessDateTime",
+      "Grid_CompanyId",
+      "Grid_FromDate",
+      "Grid_ToDate",
+      "Grid_ConsolidateTemplate",
+      "Grid_Notes"
+    ],
+    "answer": [
+      "RerunConsolidation"
+    ],
+    "values": {
+      "Grid_CompanyId": "HAL-DE",
+      "Grid_FromDate": "3/1/2027",
+      "Grid_ToDate": "3/31/2027"
+    }
+  },
+  "a11-018": {
+    "form": "runbase:LedgerExchAdj",
+    "title": "Foreign currency revaluation",
+    "system": [],
+    "show": [
+      "dialogFromDate",
+      "dialogToDate",
+      "dialogExchangeRateDate",
+      "accountSelection",
+      "dialogShowAllCurrencies",
+      "dialogPreviewBeforePost"
+    ],
+    "answer": [
+      "dialogExchangeRateDate"
+    ],
+    "explanation": "Date of rate controls which exchange rate is used, independently of the From date and To date that decide the balance. Changing To date would change the balance being revalued, and Main accounts to revalue only limits which accounts are processed."
+  }
+}
